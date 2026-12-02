@@ -33,7 +33,6 @@ export default function Footer() {
         </div>
         <div className="col">
           <h5>Support</h5>
-          <span> Contact</span><br></br>
              <Link to="/" onClick={() => handleSamePageClick("/")} style={{ textDecoration: "none" }}>Contact</Link><br></br>
           <Link to="/support" onClick={() => handleSamePageClick("/support")} style={{ textDecoration: "none" }}>Support Portal</Link><br></br>
            <Link to="/" onClick={() => handleSamePageClick("/")} style={{ textDecoration: "none" }}>Z-Connect blog</Link><br></br>
