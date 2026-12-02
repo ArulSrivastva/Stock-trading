@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom';
 export default function Universe() {
   return (
     <div className='container mt-5'>
-      <div className="row text-center">
+      <div className="row text-center" style={{ marginBottom: "2rem"}}>
         <h1>The Zerodha universe</h1>
         <p>extend your trading and investment experince even further with our partner platforms.</p>
 
