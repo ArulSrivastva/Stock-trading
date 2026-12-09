@@ -9,7 +9,7 @@ export default function Stats() {
           <div className="col-6">
             <h1 className='pb-5 fs-2'>Trust with Confidence</h1>
             <h2 className='fs-4'>Customer first always</h2>
-            <p className='text-muted'>That's why 1.3+ crore customer trust Zerodha with &#x20B9;3.5+ lakh Crores worth of equity investments. </p>
+            <p className='text-muted'>That's why 1.3+ crore customers trust Zerodha with &#x20B9;3.5+ lakh Crores worth of equity investments. </p>
             <br></br>
             <h2 className='fs-4'>No spam or gimmicks</h2>
             <p className='text-muted'>No gimmicks, spam, "gamification", or annoying push notifications. High quality apps that you use at your pace, the way you like.</p>

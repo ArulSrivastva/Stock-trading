@@ -29,7 +29,7 @@ export default function productPage() {
                 appStore="" />
             <RightSection
                 imageUrl="/media/kiteconnect.png"
-                productDescription="Build powerful trading platforms and experiences with our super simple HTTP/JSON APIs. If you are a startup, build your investment app and showcase it to our clientbase."
+                productDescription="Build powerful trading platforms and experiences with our super simple HTTP/JSON APIs. If you are a startup, build your investment app and showcase it to our client base."
                 productName="Kite Connect API"
                 learnMore="" />
             <LeftSection imageUrl="/media/varsity.png"
